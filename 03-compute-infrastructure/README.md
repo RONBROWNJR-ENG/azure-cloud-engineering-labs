@@ -1,41 +1,95 @@
-03 — Compute Infrastructure
+# 03 – Compute Infrastructure
 
-Overview
+## Project Overview
 
-This section focuses on deploying, configuring, and securing compute resources in Microsoft Azure.
+This project demonstrates the configuration and management of Azure compute infrastructure, focusing on virtual machine architecture, compute sizing, operating system selection, storage configuration, and security controls.
 
-Learning Objectives
+The objective is to understand how Azure compute resources are deployed, connected to virtual networks, secured, and monitored in a cloud environment.
 
-Understand Azure Virtual Machine architecture.
+## Environment
 
-Compare Windows and Linux virtual machines.
+- Cloud Platform: Microsoft Azure
+- Subscription: Azure for Students
+- Resource Group: `rg-cloudsec-lab`
+- Region: East US
 
-Understand VM sizing and availability options.
+## Compute Architecture
 
-Configure virtual networks and network interfaces.
+| **Component** | **Purpose** |
+|---|---|
+| Azure Virtual Machine | Provides scalable cloud-based compute capacity |
+| Virtual Machine Size | Defines CPU, memory, and performance capabilities |
+| Operating System | Provides the Windows or Linux server environment |
+| Network Interface (NIC) | Connects the VM to an Azure virtual network |
+| Managed Disk | Provides persistent storage for the VM |
+| Network Security Group (NSG) | Controls inbound and outbound network traffic |
 
-Understand managed disks and storage options.
+## Virtual Machine Configuration
 
-Apply security best practices for administrative access.
+*Planned configuration — deployment details will be documented after implementation.*
 
-Monitor VM performance and manage resource costs.
+| **Configuration** | **Planned Value** |
+|---|---|
+| VM Name | `vm-cloudsec-lab` |
+| Operating System | To be determined |
+| Virtual Network | `vnet-cloudsec-lab` |
+| Subnet | `snet-app` |
+| Public IP | Not planned initially |
+| Disk Type | To be determined |
+| Authentication | Secure administrative access |
 
-Technologies
+## Compute Security
 
-Microsoft Azure
+The lab will explore Azure compute security practices, including:
 
-Azure Virtual Machines
+- Restricting administrative access.
+- Applying Network Security Groups (NSGs).
+- Avoiding unnecessary public IP exposure.
+- Using secure authentication methods.
+- Applying operating system security updates.
+- Following least-privilege access principles.
 
-Azure Virtual Networks
+## Storage Configuration
 
-Network Security Groups (NSGs)
+The project will examine Azure Managed Disks and their role in providing persistent storage for virtual machines.
 
-Azure Managed Disks
+Areas of focus include:
 
-Azure Monitor
+- Operating system disks.
+- Data disks.
+- Disk performance tiers.
+- Storage redundancy and availability.
+- Disk encryption concepts.
 
-Environment
+## Monitoring and Management
 
-Personal Azure for Students subscription.
+Azure monitoring capabilities will be explored to understand compute resource health and performance.
 
-Note: This is a learning environment and is not connected to any employer or DoD systems.
+- Azure Monitor.
+- VM performance metrics.
+- Resource utilization.
+- Boot diagnostics.
+- Availability and health monitoring.
+
+## Skills Demonstrated
+
+- Azure compute architecture.
+- Virtual machine configuration.
+- Windows and Linux server concepts.
+- VM sizing and resource planning.
+- Azure networking integration.
+- Managed disk fundamentals.
+- Cloud infrastructure security.
+- Compute monitoring and management.
+
+## Future Improvements
+
+- Deploy a low-cost Azure virtual machine.
+- Configure secure administrative access.
+- Validate VM-to-subnet connectivity.
+- Evaluate NSG traffic restrictions.
+- Configure monitoring and diagnostics.
+- Explore infrastructure deployment using Terraform.
+- Document security findings and remediation recommendations.
+
+**Note:** This project uses a personal Azure learning environment and contains no employer or DoD configurations or data.
